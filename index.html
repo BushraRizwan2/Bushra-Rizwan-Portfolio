@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bushra Rizwan | SQA Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="A Lead SQA Engineer with 12 years of experience delivering high-quality software. Specializing in manual & automated testing, API testing, and project management." />
+    <meta name="keywords" content="SQA, Lead SQA Engineer, Quality Assurance, Software Testing, Manual Testing, API Testing, Performance Testing, Project Management, Agile, Scrum, Jira, Selenium, Postman, ISTQB, Fintech, E-commerce" />
+    <meta name="author" content="Bushra Rizwan" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://bushrarizwan.dev/" />
+
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bushrarizwan.dev/" />
+    <meta property="og:title" content="Bushra Rizwan | SQA Portfolio" />
+    <meta property="og:description" content="A Lead SQA Engineer with 12 years of experience delivering high-quality software. Specializing in manual & automated testing, API testing, and project management." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop" />
+    <meta property="og:site_name" content="Bushra Rizwan Portfolio" />
+
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://bushrarizwan.dev/" />
+    <meta property="twitter:title" content="Bushra Rizwan | SQA Portfolio" />
+    <meta property="twitter:description" content="A Lead SQA Engineer with 12 years of experience delivering high-quality software. Specializing in manual & automated testing, API testing, and project management." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // This configures Tailwind to use the 'class' strategy for dark mode.
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg-color-light: 255 255 255; /* white */
+        --bg-color-dark: 15 23 42; /* slate-900 */
+        --primary-color-from: 6 182 212; /* cyan-500 */
+        --primary-color-to: 32 159 174; /* teal-500 */
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: rgb(var(--bg-color-light));
+      }
+      .dark body {
+        background-color: rgb(var(--bg-color-dark));
+      }
+      .btn-primary {
+        background-image: linear-gradient(to right, rgb(var(--primary-color-from)), rgb(var(--primary-color-to)));
+      }
+      .transition-max-h {
+        transition: max-height 0.5s ease-in-out;
+      }
+      @keyframes blob {
+        0% { transform: translate(0px, 0px) scale(1); }
+        33% { transform: translate(30px, -50px) scale(1.1); }
+        66% { transform: translate(-20px, 20px) scale(0.9); }
+        100% { transform: translate(0px, 0px) scale(1); }
+      }
+      .animate-blob { animation: blob 7s infinite; }
+      .animation-delay-2000 { animation-delay: 2s; }
+      .animation-delay-4000 { animation-delay: 4s; }
+
+      @keyframes confetti-burst-anim {
+        from {
+            transform: translate(0, 0) scale(1);
+            opacity: 1;
+        }
+        to {
+            transform: translate(var(--tx), var(--ty)) scale(0);
+            opacity: 0;
+        }
+      }
+      [contenteditable] {
+        outline: 2px solid transparent;
+        transition: outline-color 0.3s;
+      }
+      [contenteditable="true"]:hover,
+      [contenteditable="true"]:focus {
+        outline-color: rgba(var(--primary-color-from), 0.5);
+        border-radius: 4px;
+      }
+    </style>
+     <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Bushra Rizwan",
+          "url": "https://bushrarizwan.dev/",
+          "jobTitle": "Lead SQA Engineer",
+          "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop",
+          "alumniOf": [
+            { "@type": "EducationalOrganization", "name": "NED University of Engineering and Technology" },
+            { "@type": "EducationalOrganization", "name": "D.J. Sindh Government Science College" }
+          ],
+          "knowsAbout": [
+              "SQA", "Quality Assurance", "Software Testing", "Manual Testing", "API Testing", "Performance Testing", "Project Management", "Agile", "Scrum", "Jira", "Selenium", "Postman", "ISTQB"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/bushrarizwan/",
+            "https://github.com/bushrarizwan"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "url": "https://bushrarizwan.dev/",
+          "name": "Bushra Rizwan | SQA Portfolio",
+          "publisher": {
+            "@type": "Person",
+            "name": "Bushra Rizwan"
+          },
+          "inLanguage": "en-US",
+          "description": "Portfolio of Bushra Rizwan, a Lead SQA Engineer with 12 years of experience in delivering high-quality software applications."
+        }
+      ]
+    }
+    </script>
+    <script>
+        // On page load or when changing themes, best to add inline in `head` to avoid FOUC
+        if (localStorage.theme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
